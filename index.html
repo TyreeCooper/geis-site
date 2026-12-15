@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<title>Georgia events snapshot</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><strong>Georgia events</strong> <span class="sub">static snapshot</span></div>
+  <div class="tz" id="fresh">loading…</div>
+  <button id="theme" aria-label="Toggle dark/light theme">◐</button>
+</header>
+<nav role="tablist" id="tabs">
+  <button role="tab" data-tab="list" aria-selected="true">List</button>
+  <button role="tab" data-tab="calendar">Calendar</button>
+  <button role="tab" data-tab="map">Map</button>
+  <button role="tab" data-tab="about">About</button>
+</nav>
+<section id="filters" aria-label="Filters">
+  <input id="q" type="search" placeholder="Search title, venue, city, county" aria-label="Search">
+  <select id="county" aria-label="County"><option value="">All counties</option></select>
+  <select id="category" aria-label="Category"><option value="">All categories</option></select>
+  <label class="chk">From <input id="from" type="date" aria-label="From date"></label>
+  <button id="reset">Reset</button>
+</section>
+<div id="count" class="freshness" role="status"></div>
+<main id="main"></main>
+<footer>Facts only, each linking to the publisher. Not a complete or authoritative listing; check the publisher's page before relying on any date, time or status. Times are America/New_York.</footer>
+<script src="app.js"></script>
+</body>
+</html>
